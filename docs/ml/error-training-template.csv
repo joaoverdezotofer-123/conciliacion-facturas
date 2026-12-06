@@ -1,0 +1,10 @@
+﻿# ==============================================================================
+# PLANTILLA DE DATASET DE ENTRENAMIENTO - CLASIFICACIÓN DE ERRORES DE INTEGRACIÓN
+# ==============================================================================
+# IMPORTANTE ACADÉMICO:
+# 1. Este archivo sirve como especificación del formato para entrenamiento supervisado.
+# 2. NO incluir datos personales (nombres de pacientes, cédulas, historias clínicas, etc.).
+# 3. Las etiquetas (Label) son abiertas y aprendidas por el modelo; los ejemplos son ilustrativos.
+#
+ErrorMessage,LegacySystemCode,BusinessUnitCode,TransactionType,IntegrationOrigin,StgStatusRaw,OccurredAt,Label
+"Ejemplo de mensaje de error de integracion",LEGACY_A,BU_01,Factura Fiscal,INTEGRATION_ORIGIN,E,2026-08-01,CATEGORY_NAME

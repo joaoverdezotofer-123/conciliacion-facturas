@@ -1,0 +1,33 @@
+﻿ErrorMessage,LegacySystemCode,BusinessUnitCode,TransactionType,IntegrationOrigin,StgStatusRaw,OccurredAt,Label
+"Item Legado: 063040-12; NO existe en el ERP o no tiene asignada cuenta contable de ingreso",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-01,ITEM_MAPPING
+"El codigo de item 089123-01 no se encuentra mapeado en el catalogo de articulos de ERP",LEGACY_SYS,03,Factura Fiscal,ORIGIN_A,E,2026-08-02,ITEM_MAPPING
+"Articulo 99201-99 no homologado en la tabla de cruce de inventario de cuentas por cobrar",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-03,ITEM_MAPPING
+"No se encontro equivalencia en ERP para el concepto de servicio 100293-00",LEGACY_SYS,04,Factura Fiscal,ORIGIN_A,E,2026-08-04,ITEM_MAPPING
+"Item 044192-05 sin segmento contable valido en el catalogo maestro de items",LEGACY_SYS,02,Factura Fiscal,ORIGIN_A,E,2026-08-05,ITEM_MAPPING
+"No se puede crear el cliente; Identificacion del cliente no cumple longitud valida de RUC/Cedula",LEGACY_SYS,03,Factura Fiscal,ORIGIN_A,E,2026-08-01,CUSTOMER_CONFIGURATION
+"Error en creacion de tercero: El cliente no posee direccion fiscal registrada en el sistema de origen",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-02,CUSTOMER_CONFIGURATION
+"Customer profile incomplete: falta definir la condicion de pago por defecto para la cuenta de cliente",LEGACY_SYS,02,Factura Fiscal,ORIGIN_A,E,2026-08-03,CUSTOMER_CONFIGURATION
+"No se pudo registrar el cliente en ERP AR debido a caracteres no permitidos en la razon social",LEGACY_SYS,03,Factura Fiscal,ORIGIN_A,E,2026-08-04,CUSTOMER_CONFIGURATION
+"El cliente asociado a la transaccion no existe en el maestro de terceros de la unidad operativa",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-05,CUSTOMER_CONFIGURATION
+"El periodo contable para la fecha de transaccion 2026-05-15 se encuentra CERRADO en el libro mayor",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-01,ACCOUNTING_PERIOD
+"Accounting period is closed for General Ledger; no se permiten transacciones con fecha anterior al periodo abierto",LEGACY_SYS,03,Factura Fiscal,ORIGIN_A,E,2026-08-02,ACCOUNTING_PERIOD
+"Fecha contable fuera de rango permitido: El periodo fiscal correspondiente a la factura esta bloqueado",LEGACY_SYS,02,Factura Fiscal,ORIGIN_A,E,2026-08-03,ACCOUNTING_PERIOD
+"Periodo cerrado en subdiario de Cuentas por Cobrar AR para la fecha contable indicada",LEGACY_SYS,04,Factura Fiscal,ORIGIN_A,E,2026-08-04,ACCOUNTING_PERIOD
+"No se puede contabilizar en periodo cerrado; se requiere aprobacion de reapertura contable",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-05,ACCOUNTING_PERIOD
+"El tipo de transaccion 'FACT_TIPO_A' no existe o no esta activo en ERP Receivables",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-01,DOCUMENT_TYPE_CONFIGURATION
+"Tipo de documento invalido o no homologado con los tipos de transaccion configurados en AR",LEGACY_SYS,03,Nota de Credito,ORIGIN_A,E,2026-08-02,DOCUMENT_TYPE_CONFIGURATION
+"Transaction type mapping failed: la fuente no envio una clase de transaccion valida para notas de credito",LEGACY_SYS,02,Nota de Credito,ORIGIN_A,E,2026-08-03,DOCUMENT_TYPE_CONFIGURATION
+"Tipo de comprobante fiscal no parametrizado en la definicion de tipos de transaccion de la unidad",LEGACY_SYS,04,Factura Fiscal,ORIGIN_A,E,2026-08-04,DOCUMENT_TYPE_CONFIGURATION
+"El numero de documento 007-920-000192288 ya existe registrado en la interfaz de ERP AR para la unidad",LEGACY_SYS,03,Factura Fiscal,ORIGIN_A,E,2026-08-01,DUPLICATE_DOCUMENT
+"Transaccion duplicada: ya existe un registro contabilizado con la misma referencia en el sistema destino",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-02,DUPLICATE_DOCUMENT
+"Duplicate transaction reference detected in AR interface table for business unit 01",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-03,DUPLICATE_DOCUMENT
+"Documento previamente cargado en el lote de integracion; rechazo por prevencion de duplicidad",LEGACY_SYS,02,Factura Fiscal,ORIGIN_A,E,2026-08-04,DUPLICATE_DOCUMENT
+"Unidad operativa 04 no tiene asignada la organizacion de cuentas por cobrar en el contexto de negocio",LEGACY_SYS,04,Factura Fiscal,ORIGIN_A,E,2026-08-01,BUSINESS_CONFIGURATION
+"Business Unit mapping failed: no se pudo derivar la organizacion receptora de ERP en la nube",LEGACY_SYS,02,Factura Fiscal,ORIGIN_A,E,2026-08-02,BUSINESS_CONFIGURATION
+"La unidad de negocio no tiene configurada la sucursal de emision autorizada por la autoridad tributaria",LEGACY_SYS,03,Factura Fiscal,ORIGIN_A,E,2026-08-03,BUSINESS_CONFIGURATION
+"Timeout en el servicio SOAP de importacion hacia ERP en la nube tras 120 segundos de espera",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-01,INTEGRATION_TECHNICAL
+"Fallo de comunicacion con el bus de integracion; error HTTP 503 servicio no disponible",LEGACY_SYS,03,Factura Fiscal,ORIGIN_A,E,2026-08-02,INTEGRATION_TECHNICAL
+"Error de conexion al linked server remoto durante la extraccion de datos del comprobante",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-03,INTEGRATION_TECHNICAL
+"XML malformado en el payload enviado al servicio ExternalReportWSSService",LEGACY_SYS,02,Factura Fiscal,ORIGIN_A,E,2026-08-04,INTEGRATION_TECHNICAL
+"Excepcion no controlada en el pipeline de integracion: payload corrupto o campos truncados",LEGACY_SYS,04,Factura Fiscal,ORIGIN_A,E,2026-08-05,OTHER
+"Rechazo general de validacion sin mensaje descriptivo especifico en la cabecera del lote",LEGACY_SYS,01,Factura Fiscal,ORIGIN_A,E,2026-08-06,OTHER

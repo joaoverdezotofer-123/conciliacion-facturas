@@ -1,0 +1,25 @@
+# Compilación
+bin/
+obj/
+dist/
+.angular/
+node_modules/
+*.user
+.vs/
+
+# Configuración local y secretos
+appsettings.*.local.json
+secrets.json
+.env
+.env.*
+*.pfx
+*.key
+
+# Datos y modelos locales
+*.mdf
+*.ldf
+*.log
+backend/App_Data/
+docs/ml/*.csv
+!docs/ml/error-training-synthetic-sample.csv
+!docs/ml/error-training-template.csv

@@ -1,0 +1,8 @@
+## Compilación / IDE
+bin/
+obj/
+.vs/
+
+## Secretos locales de desarrollo (dotnet user-secrets vive fuera del repo, pero por si acaso).
+appsettings.*.local.json
+secrets.json
